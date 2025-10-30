@@ -1,0 +1,160 @@
+*{
+    padding:0;
+    margin:0;
+    box-sizing: border-box;
+}
+
+body {
+  background-color: #111;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  font-family: 'Poppins', sans-serif;
+}
+
+.pricing-card {
+  position: relative;
+  background-color: #1a1a1a;
+  color: #fff;
+  width: 400px;
+  height:600px;
+  padding: 2rem 1.5rem;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(255, 215, 0, 0.2);
+  text-align: center;
+  border: 1px solid #f1b500;
+  overflow: hidden;
+  transition: all 0.5s ease;
+}
+
+.pricing-card:hover
+{
+    transform: translateY(-15px);
+    box-shadow: 0 10px 10px 10px #f1b50042;
+}
+
+.ribbon {
+  position: absolute;
+  top: 25px;
+  right: -35px;
+  background-color: #f1b500;
+  color: #ffffff;
+  padding-top:5px;
+  padding-bottom: 5px;
+  padding-left: 40px;
+  padding-right: 30px;
+  transform: rotate(45deg);
+  font-weight: 600;
+  font-size: 13px;
+}
+
+.icon {
+  /* border: 1px solid white; */
+  background-color: #2a2a2a;
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin: 0 auto 15px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.icon i {
+  font-size: 25px;
+  color: #f1b500;
+  background-color:#f1b50018 ;
+  padding:50px;
+}
+
+h2 {
+  font-size: 1.5rem;
+  margin: 10px 0 5px;
+}
+
+.subtitle {
+  color: #bbb;
+  font-size: 15px;
+  margin-bottom: 20px;
+  margin-top: 15px;
+}
+
+.price {
+  /* border:1px solid yellow; */
+  margin-top: 60px;
+  color: #fff;
+  margin-bottom: 60px;
+}
+
+.price .currency {
+  font-size: 27px;
+  vertical-align: top;
+}
+
+.price .amount {
+  font-size: 47px;
+  font-weight: 700;
+  color: #fff;
+}
+
+.price .period {
+  font-size: 20px;
+  color: #bbb;
+}
+
+.features {
+  list-style: none;
+  padding: 0;
+  margin: 20px 0;
+  text-align: left;
+}
+
+.features li {
+  /* border: 1px solid white; */
+  margin: 16px 0;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  color: #ddd;
+}
+
+.features li .check {
+  color: #f1b500;
+  margin-right: 8px;
+}
+
+.features li.disabled {
+  color: #777;
+}
+
+.features li.disabled i {
+  color: #777;
+  /* margin-right: 8px; */
+}
+
+.features i {
+    color: #f1b500;
+}
+
+.choose-btn {
+  margin-top: 10px;
+  background-color: #f1b500;
+  color: #ececec;
+  border: none;
+  padding: 12px 20px;
+  width: 100%;
+  border-radius: 25px;
+  font-size: 1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.5s ease;
+}
+
+.choose-btn:hover {
+  color:white;
+  background-color:#f1b500c5;
+  /* border: 1px solid #f1b500; */
+}
+
